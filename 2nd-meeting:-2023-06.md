@@ -31,4 +31,4 @@ Tomorrow:
 * Milestones have been created for each of the releases.
 * Maintain the glossary up to date as we develop the documentation.
 * A new branch "Documentation" will be created. It will be used to make documentation changes without modifying the rest of the proyect.
-* Connect to the SOLID pods as an API from the webapp. Possibility to change this connection in the future.
+* Initialy, our connection to the SOLID pods will be done on the front-end, as an API for the webapp. If we deem it necesary we will change this connection so that is is performed on the back-end in the future.
