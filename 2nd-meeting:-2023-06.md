@@ -16,15 +16,16 @@ React Redux
 Axios
 Postman 
 
-Basic documentation of the first three points for the proyect:
-1. Introduction and Goals: Sara, Ivan
-2. Architecture Constraints:
+We decided to split into three groups to develop the initial documentation of the proyect.
+1. Introduction and Goals: Sara María Ramírez Pérez , Iván Vega García
+2. Architecture Constraints: Andrés Álvarez Murillo, Mario Pérez Fernández 
+3. System Scope and Context: Elias Llera Garcia-Riaño, Silvia Suárez Prendes
 
 Maintain the Glossary
 
-
-Create the basic CRUD operations
-Create drafts on react
+Tomorrow:
+*Create the basic CRUD operations
+*Create drafts on react
 
 # ☑ Review state of tasks from past meetings
 
