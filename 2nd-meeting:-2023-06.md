@@ -24,8 +24,8 @@ We decided to split into three groups to develop the initial documentation of th
 Maintain the Glossary
 
 Tomorrow:
-*Create the basic CRUD operations
-*Create drafts on react
+* Create the basic CRUD operations
+* Create drafts on react
 
 # ☑ Review state of tasks from past meetings
 
