@@ -28,7 +28,7 @@ Tomorrow:
 # ☑ Review state of tasks from past meetings
 
 # 🤝 Decisions taken
-Milestones have been created for each of the releases.
-Maintain the glossary up to date as we develop the documentation.
-A new branch "Documentation" will be created. It will be used to make documentation changes without modifying the rest of the proyect.
-Connect to the SOLID pods as an API from the webapp. Possibility to change this connection in the future.
+*Milestones have been created for each of the releases.
+*Maintain the glossary up to date as we develop the documentation.
+*A new branch "Documentation" will be created. It will be used to make documentation changes without modifying the rest of the proyect.
+*Connect to the SOLID pods as an API from the webapp. Possibility to change this connection in the future.
