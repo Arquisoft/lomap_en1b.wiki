@@ -26,6 +26,7 @@ Tomorrow:
 * Create drafts on react.
 
 # ☑ Review state of tasks from past meetings
+All members of the team added their names to the Readme file to get used to the work dynamic using the repository
 
 # 🤝 Decisions taken
 * Milestones have been created for each of the releases.
