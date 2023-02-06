@@ -21,7 +21,7 @@ We decided to split into three groups to develop the initial documentation of th
 2. Architecture Constraints: Andrés Álvarez Murillo, Mario Pérez Fernández.
 3. System Scope and Context: Elias Llera Garcia-Riaño, Silvia Suárez Prendes.
 
-Tomorrow:
+On saturday we will decide if this can be done before next week:
 * Create the basic CRUD operations.
 * Create drafts on react.
 
