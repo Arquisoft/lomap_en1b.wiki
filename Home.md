@@ -6,3 +6,4 @@ Welcome to the lomap_en1b wiki!
 * [3rd meeting: 2023 02 13](https://github.com/Arquisoft/lomap_en1b/wiki/3rd-meeting:-2023-02-13)
 * [4rd meeting: 2023 02 19](https://github.com/Arquisoft/lomap_en1b/wiki/4rd-meeting:-2023-02-19)
 * [5th meeting: 2023 02 20](https://github.com/Arquisoft/lomap_en1b/wiki/5th-meeting:-2023-02-20)
+* [6th meeting: 27 02 2023](https://github.com/Arquisoft/lomap_en1b/wiki/6th-meeting-27-02-2023)
