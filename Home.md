@@ -1,7 +1,7 @@
 Welcome to the lomap_en1b wiki!
 
 # Minutes
-* [1st meeting: 2023 01 30](https://github.com/Arquisoft/lomap_en1b/wiki/2023-01-30-Meeting)
+* [1st meeting: 2023 01 30](https://github.com/Arquisoft/lomap_en1b/wiki/1st-meeting:-2023-01-30)
 * [2nd meeting: 2023 02 06](https://github.com/Arquisoft/lomap_en1b/wiki/2nd-meeting:-2023-06)
 * [3rd meeting: 2023 02 13](https://github.com/Arquisoft/lomap_en1b/wiki/3rd-meeting:-2023-02-13)
 * [4th meeting: 2023 02 19](https://github.com/Arquisoft/lomap_en1b/wiki/4th-meeting:-2023-02-19)
