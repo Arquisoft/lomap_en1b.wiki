@@ -5,7 +5,7 @@ Adds a new location to the user collection
 * location:Location - object of type location, location to add
 ## Returns
 * Collections list updated with the new location
-##Errors
+## Errors
 * If the user is not logged in
 * If we cannot access the webID of the user
 
@@ -14,6 +14,6 @@ Returns the list of locations from the user
 **GET** /location
 ## Returns
 * Collections list updated with the new location
-##Errors
+## Errors
 * If the user is not logged in
 * If we cannot access the webID of the user
