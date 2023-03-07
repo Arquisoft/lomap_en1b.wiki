@@ -15,6 +15,12 @@ Redirects the user to the POD provider log in, and back to the LoMap application
 ## Errors
 Error if the session cannot be created
 
+# Log in confirm
+
+**GET** - /auth/loginconfirm
+
+Not intended for use, URL for the POD provider to redirect and complete the log in process
+
 # Log out
 
 **GET** /auth/logout
