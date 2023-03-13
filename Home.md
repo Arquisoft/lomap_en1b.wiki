@@ -12,3 +12,5 @@ Welcome to the lomap_en1b wiki!
 # RestAPI endpoints
 * [Authorization endpoints](https://github.com/Arquisoft/lomap_en1b/wiki/Authorization-endpoints)
 * [Location endpoints](https://github.com/Arquisoft/lomap_en1b/wiki/Location-endpoints)
+
+# React Functions and Redux
