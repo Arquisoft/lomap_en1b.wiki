@@ -1,5 +1,3 @@
-Welcome to the lomap_en1b wiki!
-
 # Minutes
 * [1st meeting: 2023 01 30](https://github.com/Arquisoft/lomap_en1b/wiki/1st-meeting:-2023-01-30)
 * [2nd meeting: 2023 02 06](https://github.com/Arquisoft/lomap_en1b/wiki/2nd-meeting:-2023-02-06)
@@ -14,3 +12,5 @@ Welcome to the lomap_en1b wiki!
 * [Location endpoints](https://github.com/Arquisoft/lomap_en1b/wiki/Location-endpoints)
 
 # React Functions and Redux
+* [General Redux and Redux Toolkit Hooks Usage](https://github.com/Arquisoft/lomap_en1b/wiki/General-Redux-Hooks-consumption)
+* [Location Hooks](https://github.com/Arquisoft/lomap_en1b/wiki/Location-Hooks)
