@@ -1,4 +1,4 @@
-# Location.tsx hooks
+Hooks exported by `src/app/services/Location.tsx`
 ## useGetLocationsQuery()
 Get the full list of locations from the API
 ### Use
