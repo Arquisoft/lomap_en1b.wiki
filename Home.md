@@ -6,6 +6,7 @@
 * [5th meeting: 2023 02 20](https://github.com/Arquisoft/lomap_en1b/wiki/5th-meeting:-2023-02-20)
 * [6th meeting: 27 02 2023](https://github.com/Arquisoft/lomap_en1b/wiki/6th-meeting-27-02-2023)
 * [7th meeting: 06 03 2023](https://github.com/Arquisoft/lomap_en1b/wiki/7th-meeting:-2023-03-06)
+* [8th meeting: 13 03 2023](https://github.com/Arquisoft/lomap_en1b/wiki/8th-meeting:-2023-03-13)
 
 # RestAPI endpoints
 * [Authorization endpoints](https://github.com/Arquisoft/lomap_en1b/wiki/Authorization-endpoints)
